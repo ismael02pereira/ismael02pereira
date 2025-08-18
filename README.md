@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I'm ismael Pereira, a passionate software developer and tech enthusiast. I currently work as a Junior Software Developer at Tip Brasil.
+I'm ismael Pereira, a passionate software developer and tech enthusiast. I currently work as a Software Developer at Tip Brasil.
 With over 4 years of experience in the field, I've had the opportunity to work on various exciting projects and explore different technologies.
 
 # 🚀 Expertise
