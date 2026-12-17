@@ -47,6 +47,7 @@ O código desses sistemas é privado e pertence à empresa.
 
 ## Projetos em destaque
 
+- **[API de Cobranças](https://github.com/ismael02pereira/cobrancas-api):** API REST em Laravel 13 e PostgreSQL, com webhook idempotente, filas, Docker, testes com Pest e CI.
 - **[BarberLocal](https://barberlocal.com.br):** SaaS de agendamento e gestão para barbearias, em produção.
 - **[ihx software](https://ihxsoftware.com.br):** minha marca de desenvolvimento de sites, sistemas e aplicativos.
 - **Sistema de cobrança:** projeto próprio, com código privado.
