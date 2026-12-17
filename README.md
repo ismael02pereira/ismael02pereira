@@ -1,27 +1,75 @@
-# Hi there 👋
+# Ismael Pereira
 
-I'm ismael Pereira, a passionate software developer and tech enthusiast. I currently work as a Software Developer at Tip Brasil.
-With over 4 years of experience in the field, I've had the opportunity to work on various exciting projects and explore different technologies.
+**Desenvolvedor PHP/Laravel Pleno | Backend | APIs e Integrações**
 
-# 🚀 Expertise
+Jaboticabal/SP, Brasil · Disponível para vagas remotas, CLT ou PJ
 
-Passionate about development, with just over 3 years of experience, learning new technologies, languages ​​and methods. 
-During this development time, I am improving my skills in both front-end and back-end.
+Desenvolvedor Full Stack Pleno com mais de 5 anos de experiência em PHP e Laravel, com foco em backend.
+Hoje trabalho em 4 sistemas em produção na TIP Brasil, de plataforma de telefonia móvel a ERP financeiro.
+Já integrei 8 ERPs de provedores de internet e mais de 10 APIs de terceiros.
 
-# 💻 Tech Stack
+[Currículo online](https://ihxsoftware.com.br/curriculo/) · [LinkedIn](https://www.linkedin.com/in/ismael-pereira-55a5a422b/) · [E-mail](mailto:ismael.henrique.a.p@gmail.com)
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white)![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+## Stack
 
-# 🌐 Socials
-![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)
+![PHP, Laravel, Node.js, NestJS, MySQL, PostgreSQL, React, TypeScript, Next.js, Docker, GitHub Actions e AWS](https://skillicons.dev/icons?i=php,laravel,nodejs,nestjs,mysql,postgres,react,ts,nextjs,docker,githubactions,aws)
 
-# 📊 Github States
+- **Backend:** PHP 8, Laravel, Slim 4, Node.js, NestJS
+- **Bancos de dados:** MySQL, PostgreSQL
+- **APIs e integrações:** API REST, JWT, Swagger, CNAB 400
+- **Frontend:** React, TypeScript, Next.js
+- **Infraestrutura e ferramentas:** Docker, GitHub Actions, AWS S3, Git, Claude Code
 
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=ismael02pereira&show_icons=true&theme=radical" />
-</a>
-<br>
-<a href="https://github.com/anuraghazra/convoychat">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=ismael02pereira&layout=compact&langs_count=8&show_icons=true&theme=radical&card_width=320" />
-</a>
+## Experiência
 
+### TIP Brasil: Desenvolvedor Full Stack
+*Julho de 2022 até hoje · Remoto*
+
+Atuo em 4 sistemas em produção:
+
+- **Plataforma MVNO:** gestão de telefonia móvel, integrada à operadora Vero.
+- **API orquestradora:** API central que conecta os sistemas e serviços da empresa.
+- **Painel de serviços:** gestão dos serviços oferecidos a provedores de internet (ISPs).
+- **ERP financeiro interno:** rotinas financeiras da empresa.
+
+Também trabalho com:
+
+- Integração com 8 ERPs de ISP: IXC, SGP, Hubsoft, RBX, Atlaz, Duobox, WGC e Sigmi.
+- Remessas bancárias no padrão CNAB 400 e documentação de APIs com Swagger.
+- Code review e mentoria de desenvolvedores.
+
+O código desses sistemas é privado e pertence à empresa.
+
+### Prevet: Desenvolvedor Full Stack
+*Julho de 2021 a agosto de 2022*
+
+- Desenvolvi o software de laudos que ganhou o **1º lugar no Prêmio Inovação Aquícola (Aquishow 2022)**.
+
+## Projetos em destaque
+
+- **[BarberLocal](https://barberlocal.com.br):** SaaS de agendamento e gestão para barbearias, em produção.
+- **[ihx software](https://ihxsoftware.com.br):** minha marca de desenvolvimento de sites, sistemas e aplicativos.
+- **Sistema de cobrança:** projeto próprio, com código privado.
+- **Módulo de vagas com IA:** projeto próprio, com código privado.
+
+## Idiomas
+
+Português (nativo) · Inglês (B1) · Espanhol (B1)
+
+## Contato
+
+- **E-mail:** [ismael.henrique.a.p@gmail.com](mailto:ismael.henrique.a.p@gmail.com)
+- **LinkedIn:** [linkedin.com/in/ismael-pereira-55a5a422b](https://www.linkedin.com/in/ismael-pereira-55a5a422b/)
+- **Currículo:** [ihxsoftware.com.br/curriculo](https://ihxsoftware.com.br/curriculo/)
+
+---
+
+## English
+
+**Mid-level PHP/Laravel Developer | Backend | APIs and Integrations**
+
+Full stack developer with 5+ years of experience in PHP and Laravel, based in Brazil and working remotely. At TIP Brasil, I work on 4 production systems and have integrated 8 ISP ERPs and more than 10 third-party APIs. I also built [BarberLocal](https://barberlocal.com.br), a scheduling SaaS for barbershops, currently in production.
+
+**Main stack:** PHP 8, Laravel, Slim 4, Node.js, NestJS, MySQL, PostgreSQL, React, TypeScript, Next.js, Docker, GitHub Actions, AWS S3.
+
+**Languages:** Portuguese (native), English (B1), Spanish (B1). Open to remote positions.
